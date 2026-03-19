@@ -1,0 +1,26 @@
+        
+        /*link para fonte externa*/
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+       
+
+        /*arquivo root = resetar elementos da pagina html*/
+        :root{
+            margin: 0;
+            padding: 0;
+            /*elemento garante que o elemento padding 
+            não aumente do tamanho total do elemento*/
+            box-sizing: border-box;
+        }
+        .main-header{
+            background-image:url(https://www.10wallpaper.com/wallpaper/medium/1512/Sunset_mountain_lake-HDR_Photography_Wallpaper_medium.jpg);
+            background-repeat: no-repeat;
+            background-color: rgba(0,0,0,0.3);
+            width: 100%;
+            padding: 10px 0;
+            box-shadow: 5px 10px 10px 20px rgba(92,235,2,0.792)
+
+        
+        }
+        .main-header h1{
+            color: #616;
+        }
